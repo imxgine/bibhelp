@@ -1,0 +1,4 @@
+# The parser integration and tests target the original project's API version.
+bibtexparser==1.3.0
+pyparsing==3.0.9
+streamlit==1.69.0
