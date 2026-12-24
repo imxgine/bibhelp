@@ -1,3 +1,8 @@
+**[Open the website →](https://bibparse.streamlit.app/)**
+
+Upload a .bib file, search references, preview text replacements,
+and download your edited bibliography. No installation required.
+
 # bibhelp
 
 A web and terminal tool for loading, searching, editing, and saving BibTeX bibliographies.
