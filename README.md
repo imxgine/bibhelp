@@ -1,12 +1,12 @@
-**[Open the website →](https://bibparse.streamlit.app/)**
-
-Upload a .bib file, search references, preview text replacements,
-and download your edited bibliography. No installation required.
-
 # bibhelp
 
 A web and terminal tool for loading, searching, editing, and saving BibTeX bibliographies.
 The full installation requires Python 3.11 or newer (tested with Python 3.13).
+
+**[Open the website →](https://bibparse.streamlit.app/)**
+
+Upload a .bib file, search references, preview text replacements,
+and download your edited bibliography. No installation required.
 
 ## Setup and run
 
